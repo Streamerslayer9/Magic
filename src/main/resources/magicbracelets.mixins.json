@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.magicbracelets.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PlayerEntityMixin", "PlayerScreenHandlerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

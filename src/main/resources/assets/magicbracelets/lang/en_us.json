@@ -1,0 +1,15 @@
+{
+  "itemGroup.magicbracelets": "Magic Bracelets",
+  "item.magicbracelets.nature_bracelet": "Nature Bracelet",
+  "item.magicbracelets.fire_bracelet": "Fire Bracelet",
+  "item.magicbracelets.water_bracelet": "Water Bracelet",
+  "item.magicbracelets.sand_bracelet": "Sand Bracelet",
+  "item.magicbracelets.mana_potion": "Mana Potion",
+  "entity.magicbracelets.spell_orb": "Spell",
+  "entity.magicbracelets.roots": "Roots",
+  "key.magicbracelets.cast": "Cast Spell",
+  "category.magicbracelets": "Magic Bracelets",
+  "message.magicbracelets.no_bracelet": "You need to wear a bracelet",
+  "message.magicbracelets.no_mana": "Not enough mana",
+  "message.magicbracelets.no_target": "Look at a target first"
+}

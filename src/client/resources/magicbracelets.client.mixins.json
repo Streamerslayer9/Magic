@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.magicbracelets.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["InventoryScreenMixin", "CreativeInventoryScreenMixin", "SlotAccessor", "PlayerEntityRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
